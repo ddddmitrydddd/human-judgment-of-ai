@@ -1,0 +1,151 @@
+{
+  "2024": {
+    "n": 106134,
+    "groups": 49382,
+    "bootstrap_reps": 1000,
+    "vote_weighted": {
+      "model_a": {
+        "percent": 30.526504230501068,
+        "ci95_cluster_bootstrap": [
+          30.132304155583363,
+          30.914153962630092
+        ]
+      },
+      "model_b": {
+        "percent": 31.11067141538056,
+        "ci95_cluster_bootstrap": [
+          30.73285352883844,
+          31.510014135321068
+        ]
+      },
+      "tie": {
+        "percent": 19.29070797293987,
+        "ci95_cluster_bootstrap": [
+          18.61768136446417,
+          19.972337427641186
+        ]
+      },
+      "both_bad": {
+        "percent": 19.07211638117851,
+        "ci95_cluster_bootstrap": [
+          18.586075337280416,
+          19.562454117865624
+        ]
+      }
+    },
+    "equal_group_weight": {
+      "model_a": {
+        "percent": 32.848624549217234,
+        "ci95_cluster_bootstrap": [
+          32.480285423448976,
+          33.21938600567405
+        ]
+      },
+      "model_b": {
+        "percent": 32.72279437761173,
+        "ci95_cluster_bootstrap": [
+          32.36245339859432,
+          33.101692015985094
+        ]
+      },
+      "tie": {
+        "percent": 17.538036318109448,
+        "ci95_cluster_bootstrap": [
+          17.22531180552439,
+          17.8485522467139
+        ]
+      },
+      "both_bad": {
+        "percent": 16.890544755061587,
+        "ci95_cluster_bootstrap": [
+          16.572199525303454,
+          17.189894236595265
+        ]
+      }
+    },
+    "difference_equal_minus_vote_percentage_points": {
+      "model_a": 2.3221203187161645,
+      "model_b": 1.6121229622311717,
+      "tie": -1.7526716548304204,
+      "both_bad": -2.1815716261169236
+    }
+  },
+  "2025": {
+    "n": 135634,
+    "groups": 115372,
+    "bootstrap_reps": 1000,
+    "vote_weighted": {
+      "model_a": {
+        "percent": 35.804444313372755,
+        "ci95_cluster_bootstrap": [
+          35.54939189367467,
+          36.071853541617436
+        ]
+      },
+      "model_b": {
+        "percent": 36.7053983514458,
+        "ci95_cluster_bootstrap": [
+          36.44048699592762,
+          36.973849969598774
+        ]
+      },
+      "tie": {
+        "percent": 15.875075571022016,
+        "ci95_cluster_bootstrap": [
+          15.698139486223248,
+          16.083421700373993
+        ]
+      },
+      "both_bad": {
+        "percent": 11.615081764159429,
+        "ci95_cluster_bootstrap": [
+          11.428339505165114,
+          11.783043847989342
+        ]
+      }
+    },
+    "equal_group_weight": {
+      "model_a": {
+        "percent": 35.97472857918743,
+        "ci95_cluster_bootstrap": [
+          35.71068863184356,
+          36.24931162222517
+        ]
+      },
+      "model_b": {
+        "percent": 36.77134302129787,
+        "ci95_cluster_bootstrap": [
+          36.4857666371211,
+          37.053649577098255
+        ]
+      },
+      "tie": {
+        "percent": 15.610145608923688,
+        "ci95_cluster_bootstrap": [
+          15.420285832303218,
+          15.813829196424761
+        ]
+      },
+      "both_bad": {
+        "percent": 11.643782790591018,
+        "ci95_cluster_bootstrap": [
+          11.47256480769698,
+          11.825930038509824
+        ]
+      }
+    },
+    "difference_equal_minus_vote_percentage_points": {
+      "model_a": 0.17028426581467415,
+      "model_b": 0.06594466985206382,
+      "tie": -0.26492996209832864,
+      "both_bad": 0.028701026431587895
+    }
+  },
+  "2025_sequence_language_support": {
+    "multirow_contiguous_sessions": 9641,
+    "observed_adjacent_transitions": 13233,
+    "both_adjacent_rows_english": 6221,
+    "sessions_with_at_least_one_english_adjacent_pair": 4545
+  },
+  "interpretation": "2024 grouping is anonymized judge hash, 2025 grouping is evaluation session, not person. Bootstrap uncertainty assumes groups approximately independent; intervals are not population-representative and cross-year differences are not causal. This is a corpus aggregation sensitivity audit, not new vote-feature hypothesis testing."
+}

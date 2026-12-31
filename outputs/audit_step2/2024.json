@@ -1,0 +1,138 @@
+{
+  "rows": 106134,
+  "unique_ids": 106134,
+  "duplicate_id_rows": 0,
+  "missing_ids": 0,
+  "field_nulls": {
+    "question_id": 0,
+    "model_a": 0,
+    "model_b": 0,
+    "winner": 0,
+    "turn": 0,
+    "anony": 0,
+    "language": 0,
+    "tstamp": 0,
+    "is_code": 0,
+    "is_refusal": 0,
+    "judge_hash": 0
+  },
+  "votes": {
+    "model_b": 33019,
+    "model_a": 32399,
+    "tie": 20474,
+    "tie (bothbad)": 20242
+  },
+  "models": 55,
+  "unordered_model_pairs": 1220,
+  "pairs_with_20plus": 980,
+  "pairs_with_100plus": 380,
+  "same_model_rows": 0,
+  "languages": 90,
+  "english_rows": 57675,
+  "top_languages": {
+    "English": 57675,
+    "Russian": 11595,
+    "Chinese": 10076,
+    "unknown": 3774,
+    "Japanese": 3584,
+    "Vietnamese": 3494,
+    "German": 3301,
+    "Korean": 2619,
+    "Spanish": 1747,
+    "French": 1353
+  },
+  "min_timestamp_utc": "2024-06-20 00:00:14.605999947+00:00",
+  "max_timestamp_utc": "2024-08-19 20:05:11.229099989+00:00",
+  "bad_timestamp": 0,
+  "monthly_rows": {
+    "2024-06": 23774,
+    "2024-07": 49703,
+    "2024-08": 32657
+  },
+  "is_code": {
+    "False": 87351,
+    "True": 18783
+  },
+  "files": [
+    {
+      "filename": "pilot.parquet",
+      "bytes": 380088205,
+      "sha256": "d4c95e481b42920a19ff10eeaf1d81310b7feefb69433dffdb3af39c2c9291df",
+      "rows": 106134,
+      "schema": "question_id: string\nmodel_a: string\nmodel_b: string\nwinner: string\nconversation_a: list<element: struct<content: string, num_tokens: int64, role: string>>\n  child 0, element: struct<content: string, num_tokens: int64, role: string>\n      child 0, content: string\n      child 1, num_tokens: int64\n      child 2, role: string\nconversation_b: list<element: struct<content: string, num_tokens: int64, role: string>>\n  child 0, element: struct<content: string, num_tokens: int64, role: string>\n      child 0, content: string\n      child 1, num_tokens: int64\n      child 2, role: string\nturn: int64\nanony: bool\nlanguage: string\ntstamp: double\nconv_metadata: struct<bold_count_a: struct<**: int64, __: int64>, bold_count_b: struct<**: int64, __: int64>, conte (... 436 chars omitted)\n  child 0, bold_count_a: struct<**: int64, __: int64>\n      child 0, **: int64\n      child 1, __: int64\n  child 1, bold_count_b: struct<**: int64, __: int64>\n      child 0, **: int64\n      child 1, __: int64\n  child 2, context_a_tokens: int64\n  child 3, context_b_tokens: int64\n  child 4, header_count_a: struct<h1: int64, h2: int64, h3: int64, h4: int64, h5: int64, h6: int64>\n      child 0, h1: int64\n      child 1, h2: int64\n      child 2, h3: int64\n      child 3, h4: int64\n      child 4, h5: int64\n      child 5, h6: int64\n  child 5, header_count_b: struct<h1: int64, h2: int64, h3: int64, h4: int64, h5: int64, h6: int64>\n      child 0, h1: int64\n      child 1, h2: int64\n      child 2, h3: int64\n      child 3, h4: int64\n      child 4, h5: int64\n      child 5, h6: int64\n  child 6, list_count_a: struct<ordered: int64, unordered: int64>\n      child 0, ordered: int64\n      child 1, unordered: int64\n  child 7, list_count_b: struct<ordered: int64, unordered: int64>\n      child 0, ordered: int64\n      child 1, unordered: int64\n  child 8, sum_assistant_a_tokens: int64\n  child 9, sum_assistant_b_tokens: int64\n  child 10, sum_user_tokens: int64\n  child 11, turns: int64\nis_code: bool\nis_refusal: bool\ndedup_tag: struct<high_freq: bool, sampled: bool>\n  child 0, high_freq: bool\n  child 1, sampled: bool\ncategory_tag: struct<criteria_v0.1: struct<complexity: bool, creativity: bool, domain_knowledge: bool, problem_sol (... 148 chars omitted)\n  child 0, criteria_v0.1: struct<complexity: bool, creativity: bool, domain_knowledge: bool, problem_solving: bool, real_world (... 52 chars omitted)\n      child 0, complexity: bool\n      child 1, creativity: bool\n      child 2, domain_knowledge: bool\n      child 3, problem_solving: bool\n      child 4, real_world: bool\n      child 5, specificity: bool\n      child 6, technical_accuracy: bool\n  child 1, if_v0.1: struct<if: bool, score: double>\n      child 0, if: bool\n      child 1, score: double\n  child 2, math_v0.1: struct<math: bool>\n      child 0, math: bool\njudge_hash: string\n__index_level_0__: int64\n-- schema metadata --\npandas: '{\"index_columns\": [\"__index_level_0__\"], \"column_indexes\": [{\"na' + 2205"
+    }
+  ],
+  "anonymous": {
+    "True": 106134
+  },
+  "turn_counts": {
+    "1": 88654,
+    "2": 9747,
+    "3": 3469,
+    "4": 1667,
+    "5": 875,
+    "6": 514,
+    "7": 310,
+    "8": 212,
+    "9": 151,
+    "10": 107,
+    "11": 83,
+    "12": 65,
+    "13": 39,
+    "14": 35,
+    "16": 29,
+    "15": 28,
+    "17": 28,
+    "18": 22,
+    "19": 14,
+    "21": 11,
+    "20": 9,
+    "50": 9,
+    "27": 7,
+    "23": 6,
+    "26": 5,
+    "22": 5,
+    "25": 5,
+    "30": 3,
+    "24": 3,
+    "29": 3,
+    "31": 2,
+    "44": 2,
+    "34": 2,
+    "38": 2,
+    "36": 2,
+    "39": 1,
+    "28": 1,
+    "43": 1,
+    "48": 1,
+    "35": 1,
+    "45": 1,
+    "37": 1,
+    "33": 1,
+    "32": 1
+  },
+  "is_refusal": {
+    "False": 101313,
+    "True": 4821
+  },
+  "judge_groups": {
+    "groups": 49382,
+    "rows_nonmissing": 106134,
+    "missing_rows": 0,
+    "singleton_groups": 32839,
+    "groups_2plus": 16543,
+    "groups_5plus": 3772,
+    "groups_10plus": 1149,
+    "max_rows_per_group": 815,
+    "rows_in_repeated_groups": 73295
+  },
+  "prompt_integrity": {
+    "malformed_or_missing_conversation": 0,
+    "missing_first_user_text": 3,
+    "first_prompt_mismatch": 0,
+    "matched_single_turn_prompts": 88651,
+    "unique_whitespace_normalized_single_turn_prompts": 72645,
+    "single_turn_rows_in_repeated_prompt_groups": 23327,
+    "maximum_prompt_group_size": 692
+  }
+}
