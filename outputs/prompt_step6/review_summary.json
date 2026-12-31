@@ -1,0 +1,21 @@
+{
+  "n": 72,
+  "reviewer": "single AI reviewer; prompt-only excerpt, no labels or outcome shown during individual coding; aggregate results already known",
+  "counts": {
+    "explicit_code_cue": {
+      "uncertain": 2,
+      "code": 19,
+      "noncode": 3
+    },
+    "no_code_cue": {
+      "noncode": 23,
+      "uncertain": 1
+    },
+    "ambiguous_technical": {
+      "noncode": 18,
+      "uncertain": 4,
+      "code": 2
+    }
+  },
+  "limitations": "24 per classifier category; not prevalence or sensitivity, truncated excerpts, no independent human agreement; overlap with step 5 excluded by approximate excerpt prefix only."
+}
