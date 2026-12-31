@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "R001",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R002",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R003",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R004",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R005",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R006",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R007",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R008",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R009",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R010",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "code"
+  },
+  {
+    "id": "R011",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R012",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R013",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R014",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R015",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R016",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R017",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R018",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R019",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R020",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R021",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R022",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R023",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R024",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R025",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R026",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R027",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R028",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R029",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R030",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R031",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R032",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R033",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "uncertain",
+    "actual_task": "code"
+  },
+  {
+    "id": "R034",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R035",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R036",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R037",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R038",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R039",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R040",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R041",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R042",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R043",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R044",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R045",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R046",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R047",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R048",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R049",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R050",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R051",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R052",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R053",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R054",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R055",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R056",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R057",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R058",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R059",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R060",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R061",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R062",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R063",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R064",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R065",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R066",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R067",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R068",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R069",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R070",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R071",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R072",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R073",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R074",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "uncertain",
+    "actual_task": "code"
+  },
+  {
+    "id": "R075",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R076",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R077",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R078",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R079",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R080",
+    "kind": "example",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R081",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "code"
+  },
+  {
+    "id": "R082",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R083",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R084",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R085",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R086",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R087",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R088",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R089",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "uncertain",
+    "actual_task": "code"
+  },
+  {
+    "id": "R090",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "code"
+  },
+  {
+    "id": "R091",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R092",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R093",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "code"
+  },
+  {
+    "id": "R094",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "deferred",
+    "actual_task": "code"
+  },
+  {
+    "id": "R095",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R096",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R097",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R098",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "uncertain",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R099",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R100",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "uncertain",
+    "actual_task": "code"
+  },
+  {
+    "id": "R101",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R102",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R103",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R104",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R105",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R106",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R107",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R108",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R109",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "deferred",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R110",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R111",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "specific",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R112",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R113",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R114",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R115",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R116",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R117",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  },
+  {
+    "id": "R118",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R119",
+    "kind": "offer",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R120",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R121",
+    "kind": "example",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "yes",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R122",
+    "kind": "offer",
+    "code": false,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R123",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "code"
+  },
+  {
+    "id": "R124",
+    "kind": "example",
+    "code": false,
+    "stratum": "near_negative",
+    "annotation": "not_visible",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R125",
+    "kind": "offer",
+    "code": true,
+    "stratum": "positive",
+    "annotation": "generic",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R126",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R127",
+    "kind": "example",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R128",
+    "kind": "example",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "yes",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R129",
+    "kind": "example",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "not_visible",
+    "actual_task": "code"
+  },
+  {
+    "id": "R130",
+    "kind": "offer",
+    "code": false,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "noncode"
+  },
+  {
+    "id": "R131",
+    "kind": "offer",
+    "code": true,
+    "stratum": "near_negative",
+    "annotation": "none",
+    "actual_task": "uncertain"
+  },
+  {
+    "id": "R132",
+    "kind": "offer",
+    "code": true,
+    "stratum": "random_negative",
+    "annotation": "none",
+    "actual_task": "code"
+  }
+]

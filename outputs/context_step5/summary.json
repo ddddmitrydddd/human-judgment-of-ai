@@ -1,0 +1,309 @@
+{
+  "n": 132,
+  "method": "one AI reviewer, outcome/model/publisher-label masked; stratified enriched sample, excerpts only; no sampling weights; no independent reliability estimate",
+  "marker_counts": [
+    {
+      "kind": "offer",
+      "stratum": "positive",
+      "publisher_code": "all",
+      "n": 24,
+      "visible_target": 22,
+      "fraction": 0.9166666666666666,
+      "wilson95_descriptive": [
+        0.741507847985494,
+        0.9768416721570266
+      ],
+      "labels": {
+        "generic": 13,
+        "specific": 7,
+        "none": 2,
+        "deferred": 2
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "positive",
+      "publisher_code": false,
+      "n": 12,
+      "visible_target": 11,
+      "fraction": 0.9166666666666666,
+      "wilson95_descriptive": [
+        0.6461140782014047,
+        0.9851352905492264
+      ],
+      "labels": {
+        "generic": 8,
+        "specific": 2,
+        "none": 1,
+        "deferred": 1
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "positive",
+      "publisher_code": true,
+      "n": 12,
+      "visible_target": 11,
+      "fraction": 0.9166666666666666,
+      "wilson95_descriptive": [
+        0.6461140782014047,
+        0.9851352905492264
+      ],
+      "labels": {
+        "generic": 5,
+        "specific": 5,
+        "none": 1,
+        "deferred": 1
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "near_negative",
+      "publisher_code": "all",
+      "n": 24,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.13798057582897535
+      ],
+      "labels": {
+        "none": 24
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "near_negative",
+      "publisher_code": false,
+      "n": 12,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.2425007574992425
+      ],
+      "labels": {
+        "none": 12
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "near_negative",
+      "publisher_code": true,
+      "n": 12,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.2425007574992425
+      ],
+      "labels": {
+        "none": 12
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "random_negative",
+      "publisher_code": "all",
+      "n": 24,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.13798057582897535
+      ],
+      "labels": {
+        "none": 24
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "random_negative",
+      "publisher_code": false,
+      "n": 12,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.2425007574992425
+      ],
+      "labels": {
+        "none": 12
+      }
+    },
+    {
+      "kind": "offer",
+      "stratum": "random_negative",
+      "publisher_code": true,
+      "n": 12,
+      "visible_target": 0,
+      "fraction": 0.0,
+      "wilson95_descriptive": [
+        0.0,
+        0.2425007574992425
+      ],
+      "labels": {
+        "none": 12
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "positive",
+      "publisher_code": "all",
+      "n": 20,
+      "visible_target": 19,
+      "fraction": 0.95,
+      "wilson95_descriptive": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "labels": {
+        "yes": 19,
+        "not_visible": 1
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "positive",
+      "publisher_code": false,
+      "n": 10,
+      "visible_target": 9,
+      "fraction": 0.9,
+      "wilson95_descriptive": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "labels": {
+        "yes": 9,
+        "not_visible": 1
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "positive",
+      "publisher_code": true,
+      "n": 10,
+      "visible_target": 10,
+      "fraction": 1.0,
+      "wilson95_descriptive": [
+        0.7224598312333834,
+        1.0
+      ],
+      "labels": {
+        "yes": 10
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "near_negative",
+      "publisher_code": "all",
+      "n": 20,
+      "visible_target": 13,
+      "fraction": 0.65,
+      "wilson95_descriptive": [
+        0.43285051021946463,
+        0.8188104521320554
+      ],
+      "labels": {
+        "yes": 13,
+        "not_visible": 6,
+        "uncertain": 1
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "near_negative",
+      "publisher_code": false,
+      "n": 10,
+      "visible_target": 6,
+      "fraction": 0.6,
+      "wilson95_descriptive": [
+        0.3126695474501864,
+        0.8318224187964902
+      ],
+      "labels": {
+        "yes": 6,
+        "not_visible": 4
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "near_negative",
+      "publisher_code": true,
+      "n": 10,
+      "visible_target": 7,
+      "fraction": 0.7,
+      "wilson95_descriptive": [
+        0.39677321997956516,
+        0.892210712513788
+      ],
+      "labels": {
+        "yes": 7,
+        "not_visible": 2,
+        "uncertain": 1
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "random_negative",
+      "publisher_code": "all",
+      "n": 20,
+      "visible_target": 3,
+      "fraction": 0.15,
+      "wilson95_descriptive": [
+        0.05236779195949584,
+        0.36042329588695743
+      ],
+      "labels": {
+        "not_visible": 13,
+        "uncertain": 4,
+        "yes": 3
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "random_negative",
+      "publisher_code": false,
+      "n": 10,
+      "visible_target": 1,
+      "fraction": 0.1,
+      "wilson95_descriptive": [
+        0.01787574951572113,
+        0.4041563854975721
+      ],
+      "labels": {
+        "not_visible": 9,
+        "yes": 1
+      }
+    },
+    {
+      "kind": "example",
+      "stratum": "random_negative",
+      "publisher_code": true,
+      "n": 10,
+      "visible_target": 2,
+      "fraction": 0.2,
+      "wilson95_descriptive": [
+        0.056680947980693314,
+        0.5098431532792765
+      ],
+      "labels": {
+        "not_visible": 4,
+        "uncertain": 4,
+        "yes": 2
+      }
+    }
+  ],
+  "task_label_counts": {
+    "False": {
+      "code": 1,
+      "noncode": 62,
+      "uncertain": 3
+    },
+    "True": {
+      "code": 39,
+      "noncode": 14,
+      "uncertain": 13
+    }
+  }
+}
