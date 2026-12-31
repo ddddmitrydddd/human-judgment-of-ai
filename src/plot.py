@@ -1,0 +1,5 @@
+from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+p=Path('outputs'); d=pd.read_csv(p/'descriptive.csv').set_index('cue').reindex(['brevity','neither','detail','mixed']).dropna(subset=['n'])
+fig,ax=plt.subplots(figsize=(8,4.4)); bars=ax.barh(d.index,d.longer_win_pct,color=['#386a85' if c!='neither' else '#a0a8ac' for c in d.index]); ax.axvline(50,color='#555',ls='--',lw=1); ax.set_xlim(0,100); ax.set_xlabel('Longer answer won (% of unequal-length decisive votes)'); ax.set_title('2024 Arena pilot: prompt cues and longer-answer preference',loc='left',fontsize=12); ax.invert_yaxis(); ax.bar_label(bars,labels=[f'{v:.1f}% · n={n:,}' for v,n in zip(d.longer_win_pct,d.unequal_n)],padding=4,fontsize=9); ax.spines[['top','right','left']].set_visible(False); fig.text(.01,.01,'Descriptive only; heuristic cues; not model- or judge-adjusted. Primary 2023 data not analyzed.',fontsize=8); fig.tight_layout(rect=[0,.04,1,1]); fig.savefig(p/'length_preference.png',dpi=170); plt.close(fig)
